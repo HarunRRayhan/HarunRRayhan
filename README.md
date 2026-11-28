@@ -104,11 +104,11 @@ I'm a solution architect and software engineer. I design and build systems end t
 ## Latest writing
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://harun.dev/blog/catch-lambda-jobs-that-succeed-but-write-nothing">How to Catch AWS Lambda Jobs That Succeed but Write Nothing</a></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://harun.dev/blog/build-instant-server-service-firecracker-microvms">How to Build Your Own Instant-Server Service Using Firecracker MicroVMs</a></li>
+<li><a href="https://harun.dev/blog/catch-lambda-jobs-that-succeed-but-write-nothing">How to Catch AWS Lambda Jobs That Succeed but Write Nothing</a></li>
 <li><a href="https://harun.dev/blog/agents-md-is-code">Your AGENTS.md Is Code. Review It Like Code.</a></li>
 <li><a href="https://harun.dev/blog/your-agent-is-only-as-good-as-your-codebase">Your Agent Is Only as Good as Your Codebase</a></li>
 <li><a href="https://harun.dev/blog/why-rust-is-faster-than-python-javascript-php-and-go">Why Rust Finishes That Loop Before Python, PHP, JavaScript, and Go</a></li>
-<li><a href="https://harun.dev/blog/why-s3-presigned-urls">Why You Should Use S3 Presigned URLs to Upload Big Static Files</a></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
