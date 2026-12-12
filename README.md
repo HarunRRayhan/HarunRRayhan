@@ -104,11 +104,11 @@ I'm a solution architect and software engineer. I design and build systems end t
 ## Latest writing
 
 <ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://harun.dev/blog/block-scanner-traffic-cloudflare-waf-rules">Block Scanner Traffic at the Edge With Cloudflare, Without Breaking Your Site</a></li>
+<!-- BLOG-POST-LIST:START --><li><a href="https://harun.dev/blog/laravel-go-what-is-it-should-go-developers-use-it">Laravel Go: What Is It, and Should a Go Developer Use It?</a></li>
+<li><a href="https://harun.dev/blog/block-scanner-traffic-cloudflare-waf-rules">Block Scanner Traffic at the Edge With Cloudflare, Without Breaking Your Site</a></li>
 <li><a href="https://harun.dev/blog/laravel-released-its-rust-framework">Laravel Released Its Rust Framework. Here&#39;s What I&#39;d Move Off PHP</a></li>
 <li><a href="https://harun.dev/blog/build-instant-server-service-firecracker-microvms">How to Build Your Own Instant-Server Service Using Firecracker MicroVMs</a></li>
 <li><a href="https://harun.dev/blog/catch-lambda-jobs-that-succeed-but-write-nothing">How to Catch AWS Lambda Jobs That Succeed but Write Nothing</a></li>
-<li><a href="https://harun.dev/blog/agents-md-is-code">Your AGENTS.md Is Code. Review It Like Code.</a></li>
 <!-- BLOG-POST-LIST:END -->
 </ul>
 
